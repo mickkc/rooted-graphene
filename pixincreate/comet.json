@@ -1,7 +1,7 @@
 {
   "version": 2,
   "full": {
-    "location_ota": "https://github.com/mickkc/rooted-graphene/releases/download/2026081301/comet-2026081301-d3bd01e-pixincreate-v30.7.zip",
-    "location_csig": "https://github.com/mickkc/rooted-graphene/releases/download/2026081301/comet-2026081301-d3bd01e-pixincreate-v30.7.zip.csig"
+    "location_ota": "https://github.com/mickkc/rooted-graphene/releases/download/2026121601/comet-2026121601-3a4cf40-pixincreate-v31.0-3.zip",
+    "location_csig": "https://github.com/mickkc/rooted-graphene/releases/download/2026121601/comet-2026121601-3a4cf40-pixincreate-v31.0-3.zip.csig"
   }
 }
